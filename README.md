@@ -1,3 +1,29 @@
+<p align="center">
+  <img src="docs/assets/readme-banner.svg" alt="Cybersecurity Reading List - curated book index" width="100%" />
+</p>
+
+<h1 align="center">Cybersecurity Reading List</h1>
+
+<p align="center">649+ books organised by domain — legitimate sources only.</p>
+
+<p align="center">
+  <kbd>Curated Index</kbd> <kbd>12 Domains</kbd> <kbd>649+ Titles</kbd>
+</p>
+
+<p align="center">
+  <a href="#architecture">Architecture</a> ·
+  <a href="TODO.md">TODO</a>
+</p>
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Index["README index"] --> Books["books/*.md by domain"]
+    Books --> OL["Open Library entries"]
+    OL --> Legit["Buy, borrow or read legitimately"]
+```
+
 # 🛡️ Cybersecurity Reading List
 
 ### A curated index of 649+ cybersecurity, networking, cryptography & pentesting books — organised by domain.
